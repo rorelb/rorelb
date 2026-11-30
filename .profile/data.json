@@ -1,5 +1,5 @@
 {
- "key": "fedc2925",
+ "key": "bbb5c9cf",
  "stars": 0,
  "contributions": 21,
  "repos": 8,
@@ -84,9 +84,13 @@
    {
     "c": 3,
     "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
     "today": true
    },
-   null,
    null,
    null,
    null,
