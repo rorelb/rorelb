@@ -1,5 +1,5 @@
 {
- "key": "cdd6196b",
+ "key": "3382e68a",
  "stars": 0,
  "contributions": 21,
  "repos": 8,
@@ -94,9 +94,13 @@
    {
     "c": 0,
     "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
     "today": true
    },
-   null,
    null,
    null,
    null
